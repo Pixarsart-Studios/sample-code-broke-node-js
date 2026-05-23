@@ -20,7 +20,7 @@
     "@nestjs/jwt": "^10.2.0",
     "@nestjs/mongoose": "^10.1.0",
     "@nestjs/passport": "^10.0.3",
-    "@nestjs/platform-express": "^10.4.15",
+    "@nestjs/platform-express": "^11.1.23",
     "bcryptjs": "^2.4.3",
     "class-transformer": "^0.5.1",
     "google-auth-library": "^9.15.1",
